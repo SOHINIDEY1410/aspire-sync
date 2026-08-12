@@ -43,12 +43,5 @@ A modern and interactive **College Finder Web Application** built with React, wh
 
 ---
 
-## 📧 Contact
-For queries, suggestions, or collaborations:
-Developer: Sampreet Ghosh
-Email: ghosh.sampreet@gmail.com
 
----
-
-## ⭐ Don’t forget to star the repo if you like this project!
 
